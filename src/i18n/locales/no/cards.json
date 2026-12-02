@@ -489,10 +489,6 @@
     "scoring": "1 poeng per Grisunge",
     "context": "Hvor mange Grisunger har Woodland-symbolet?"
   },
-  "honey_bee": {
-    "name": "Honningbie",
-    "scoring": "1 poeng per plante"
-  },
   "ash": {
     "name": "Ask",
     "scoring": "1 poeng per kort med samme tresymbol + 1 per plante (planter telles automatisk)",

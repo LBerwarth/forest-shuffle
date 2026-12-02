@@ -489,10 +489,6 @@
     "scoring": "1 Punkt pro Frischling",
     "context": "Wie viele Frischlinge zeigen das Waldrand-Symbol?"
   },
-  "honey_bee": {
-    "name": "Honigbiene",
-    "scoring": "1 Punkt pro Pflanze"
-  },
   "ash": {
     "name": "Esche",
     "scoring": "1 Punkt pro Karte mit dem gleichen Baumsymbol + 1 pro Pflanze (Pflanzen automatisch gezählt)",

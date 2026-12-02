@@ -489,10 +489,6 @@
     "scoring": "1 ponto por Leitão",
     "context": "Quantos Leitões mostram o símbolo Woodland?"
   },
-  "honey_bee": {
-    "name": "Abelha-do-mel",
-    "scoring": "1 ponto por planta"
-  },
   "ash": {
     "name": "Freixo",
     "scoring": "1 ponto por carta com o mesmo símbolo de árvore + 1 por planta (plantas contadas automaticamente)",

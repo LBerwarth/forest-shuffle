@@ -72,7 +72,6 @@ const classicStats: Record<string, StatDef> = {
   // Bottom
   hedgehog: (ctx) => [{ iconKey: 'butterfly', value: ctx.tagCounts.butterfly }],
   stinging_nettle: (ctx) => [{ iconKey: 'butterfly', value: ctx.tagCounts.butterfly }],
-  honey_bee: (ctx) => [{ iconKey: 'plant', value: ctx.tagCounts.plant }],
   blackberries: (ctx) => [{ iconKey: 'plant', value: ctx.tagCounts.plant }],
   stag_beetle: (ctx) => [{ iconKey: 'pawed', value: ctx.tagCounts.pawed }],
   wood_ant: (ctx) => [{ iconKey: 'insect', value: ctx.slotCounts.bottom }],

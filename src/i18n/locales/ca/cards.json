@@ -489,10 +489,6 @@
     "scoring": "1 punt per Godall",
     "context": "Quants Godalls mostren el símbol de Woodland Edge?"
   },
-  "honey_bee": {
-    "name": "Abella de la mel",
-    "scoring": "1 punt per planta"
-  },
   "ash": {
     "name": "Freixe comú",
     "scoring": "1 punt per carta amb el mateix símbol d'arbre + 1 per planta (plantes comptades automàticament)",

@@ -489,10 +489,6 @@
     "scoring": "Domuz yavrusu başına 1 puan",
     "context": "Kaç Domuz yavrusunda Woodland sembolü var?"
   },
-  "honey_bee": {
-    "name": "Bal arısı",
-    "scoring": "bitki başına 1 puan"
-  },
   "ash": {
     "name": "Dişbudak",
     "scoring": "aynı ağaç sembolüne sahip her kart için 1 puan + her bitki için 1 puan (bitkiler otomatik sayılır)",

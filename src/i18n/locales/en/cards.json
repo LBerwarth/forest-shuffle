@@ -489,10 +489,6 @@
     "scoring": "1 point per Squeaker",
     "context": "How many Squeakers show the Woodland Edge symbol?"
   },
-  "honey_bee": {
-    "name": "Honey Bee",
-    "scoring": "1 point per plant"
-  },
   "ash": {
     "name": "Ash",
     "scoring": "1 point per card with the same tree symbol + 1 per plant (plants counted automatically)",

@@ -489,10 +489,6 @@
     "scoring": "1 punto por Jabato",
     "context": "¿Cuántos Jabatos muestran el símbolo de Woodland?"
   },
-  "honey_bee": {
-    "name": "Abeja melífera",
-    "scoring": "1 punto por planta"
-  },
   "ash": {
     "name": "Fresno común",
     "scoring": "1 punto por carta con el mismo símbolo de árbol + 1 por planta (plantas contadas automáticamente)",

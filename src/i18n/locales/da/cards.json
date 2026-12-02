@@ -489,10 +489,6 @@
     "scoring": "1 point pr. grisling",
     "context": "Hvor mange grislinger har Woodland Edge-symbolet?"
   },
-  "honey_bee": {
-    "name": "Honningbi",
-    "scoring": "1 point pr. plante"
-  },
   "ash": {
     "name": "Ask",
     "scoring": "1 point pr. kort med samme træsymbol + 1 pr. plante (planter tælles automatisk)",

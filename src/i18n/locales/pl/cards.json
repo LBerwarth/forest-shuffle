@@ -489,10 +489,6 @@
     "scoring": "1 punkt za Warchlaka",
     "context": "Ile Warchlaków ma symbol Woodland Edge?"
   },
-  "honey_bee": {
-    "name": "Pszczoła miodna",
-    "scoring": "1 punkt za roślinę"
-  },
   "ash": {
     "name": "Jesion",
     "scoring": "1 punkt za kartę z tym samym symbolem drzewa + 1 za roślinę (rośliny liczone automatycznie)",

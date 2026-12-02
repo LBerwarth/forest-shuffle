@@ -410,7 +410,7 @@
     "scoring": "1 point par plante"
   },
   "bee_swarm": {
-    "name": "Essaim d'abeilles",
+    "name": "Abeille mellifère",
     "scoring": "1 point par plante"
   },
   "crane_fly": {
@@ -488,10 +488,6 @@
     "name": "Marcassin",
     "scoring": "1 point par Marcassin",
     "context": "Combien de Marcassins portent le symbole Lisière de forêt\u00a0?"
-  },
-  "honey_bee": {
-    "name": "Abeille mellifère",
-    "scoring": "1 point par plante"
   },
   "ash": {
     "name": "Frêne commun",

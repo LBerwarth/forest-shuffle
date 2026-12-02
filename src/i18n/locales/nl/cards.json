@@ -489,10 +489,6 @@
     "scoring": "1 punt per Frisling",
     "context": "Hoeveel Frislingen tonen het Woodland-symbool?"
   },
-  "honey_bee": {
-    "name": "Honingbij",
-    "scoring": "1 punt per plant"
-  },
   "ash": {
     "name": "Es",
     "scoring": "1 punt per kaart met hetzelfde boomsymbool + 1 per plant (planten automatisch geteld)",

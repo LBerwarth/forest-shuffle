@@ -489,10 +489,6 @@
     "scoring": "1 bod za sele",
     "context": "Kolik Selat má symbol Woodland Edge?"
   },
-  "honey_bee": {
-    "name": "Včela medonosná",
-    "scoring": "1 bod za rostlinu"
-  },
   "ash": {
     "name": "Jasan ztepilý",
     "scoring": "1 bod za kartu se stejným symbolem stromu + 1 za rostlinu (rostliny počítány automaticky)",

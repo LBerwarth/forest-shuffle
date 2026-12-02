@@ -489,10 +489,6 @@
     "scoring": "1 piste / porsas",
     "context": "Kuinka monessa porsaassa on Woodland-symboli?"
   },
-  "honey_bee": {
-    "name": "Tarhamehiläinen",
-    "scoring": "1 piste / kasvi"
-  },
   "ash": {
     "name": "Saarni",
     "scoring": "1 piste / kortti, jossa sama puusymboli + 1 / kasvi (kasvit lasketaan automaattisesti)",

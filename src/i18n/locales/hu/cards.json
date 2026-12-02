@@ -489,10 +489,6 @@
     "scoring": "1 pont darabonként",
     "context": "Hány malacon látható a Woodland szimbólum?"
   },
-  "honey_bee": {
-    "name": "Házi méh",
-    "scoring": "1 pont növényenként"
-  },
   "ash": {
     "name": "Magas kőris",
     "scoring": "1 pont az azonos faszimbólumú kártyánként + 1 növényenként (a növények automatikusan)",

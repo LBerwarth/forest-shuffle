@@ -489,10 +489,6 @@
     "scoring": "1 poäng per Kulting",
     "context": "Hur många Kultingar har Woodland-symbolen?"
   },
-  "honey_bee": {
-    "name": "Honungsbi",
-    "scoring": "1 poäng per växt"
-  },
   "ash": {
     "name": "Ask",
     "scoring": "1 poäng per kort med samma trädsymbol + 1 per växt (växter räknas automatiskt)",

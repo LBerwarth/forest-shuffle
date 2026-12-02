@@ -37,7 +37,7 @@ const CARD_ICON_KEYS: Record<string, string> = {
   // Insects
   stag_beetle: 'insect', wood_ant: 'insect', violet_carpenter_bee: 'insect',
   fireflies: 'insect', gnat: 'insect', great_green_bush_cricket: 'insect',
-  honey_bee: 'insect', bee_swarm: 'insect', crane_fly: 'insect',
+  bee_swarm: 'insect', crane_fly: 'insect',
 
   // Mushrooms
   penny_bun: 'mushroom', chanterelle: 'mushroom', fly_agaric: 'mushroom',

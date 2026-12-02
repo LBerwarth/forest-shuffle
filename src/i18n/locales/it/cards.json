@@ -489,10 +489,6 @@
     "scoring": "1 punto per Cinghialetto",
     "context": "Quanti Cinghialetti mostrano il simbolo Woodland?"
   },
-  "honey_bee": {
-    "name": "Ape mellifera",
-    "scoring": "1 punto per pianta"
-  },
   "ash": {
     "name": "Frassino",
     "scoring": "1 punto per carta con lo stesso simbolo d'albero + 1 per pianta (piante contate automaticamente)",

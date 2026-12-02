@@ -285,7 +285,6 @@ const scoringFunctions: Record<string, ScoringFunction> = {
   water_vole: () => 0,
   wild_tulip: (count) => count * 3,
   wild_boar_piglet: (count) => count * 1,
-  honey_bee: (count, ctx) => count * countTag(ctx, 'plant'),
 
   // --- LATERAL SLOT ---
   // Bats - each bat scores 5 pts per copy when 3+ unique species

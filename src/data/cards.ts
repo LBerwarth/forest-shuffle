@@ -100,7 +100,6 @@ export const CARDS: CardDefinition[] = [
   // Woodland Edge adds Squeaker copies that carry the woodland-edge symbol — the
   // context question asks how many, so the Wildcat can count them.
   { key: 'wild_boar_piglet', category: 'lateral', tags: ['cloven_hoofed'], expansion: 'base', scoringType: 'fixed', needsContext: true, contextCappedByCount: true, contextOnlyWithExpansion: 'woodland' },
-  { key: 'honey_bee', category: 'lateral', tags: ['insect', 'woodland_edge'], expansion: 'woodland', scoringType: 'per_tag' },
 
   // ============================================================
   // LATERAL SLOT
