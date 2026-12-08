@@ -88,7 +88,7 @@ export const CARDS: CardDefinition[] = [
   { key: 'gentian', category: 'bottom', tags: ['plant', 'alpine'], expansion: 'alpine', scoringType: 'per_tag' },
   { key: 'edelweiss', category: 'bottom', tags: ['plant', 'alpine'], expansion: 'alpine', scoringType: 'fixed' },
   // Woodland bottom (all Woodland Edge cards carry the woodland-edge symbol)
-  { key: 'black_trumpet', category: 'bottom', tags: ['mushroom', 'woodland_edge'], expansion: 'woodland', scoringType: 'fixed' },
+  { key: 'black_trumpet', category: 'bottom', tags: ['mushroom', 'alpine'], expansion: 'alpine', scoringType: 'fixed' },
   { key: 'digitalis', category: 'bottom', tags: ['plant', 'woodland_edge'], expansion: 'woodland', scoringType: 'custom' },
   { key: 'great_green_bush_cricket', category: 'bottom', tags: ['insect', 'woodland_edge'], expansion: 'woodland', scoringType: 'per_tag' },
   { key: 'stinging_nettle', category: 'bottom', tags: ['plant', 'woodland_edge'], expansion: 'woodland', scoringType: 'per_tag' },
