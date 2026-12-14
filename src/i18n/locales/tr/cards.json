@@ -420,7 +420,7 @@
   "elk": {
     "name": "Mus (sığın)",
     "scoring": "her ağaç fidanı ve Mus'un ağaç sembollerini gösteren her kart için 2 puan (kendisi dahil)",
-    "context": "Mus'un ağaç sembollerini gösteren kartlar + fidanlar"
+    "context": "Mus'un ağaç sembollerini gösteren kartlar"
   },
   "european_bison": {
     "name": "Avrupa bizonu",

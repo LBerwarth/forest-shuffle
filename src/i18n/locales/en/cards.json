@@ -420,7 +420,7 @@
   "elk": {
     "name": "Elk",
     "scoring": "2 pts per tree sapling and per card showing Elk's tree symbols (incl. itself)",
-    "context": "Cards showing Elk's tree symbols + saplings"
+    "context": "Cards showing Elk's tree symbols"
   },
   "european_bison": {
     "name": "European Bison",

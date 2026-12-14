@@ -420,7 +420,7 @@
   "elk": {
     "name": "Élan",
     "scoring": "2 pts par jeune pousse et par carte avec les symboles d'arbre de l'Élan (lui-même inclus)",
-    "context": "Cartes avec les symboles d'arbre de l'Élan + jeunes pousses"
+    "context": "Cartes avec les symboles d'arbre de l'Élan"
   },
   "european_bison": {
     "name": "Bison d'Europe",

@@ -420,7 +420,7 @@
   "elk": {
     "name": "Eland",
     "scoring": "2 ptn per jonge boom en per kaart met de boomsymbolen van de Eland (incl. zichzelf)",
-    "context": "Kaarten met de boomsymbolen van de Eland + jonge bomen"
+    "context": "Kaarten met de boomsymbolen van de Eland"
   },
   "european_bison": {
     "name": "Wisent",

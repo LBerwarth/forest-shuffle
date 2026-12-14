@@ -420,7 +420,7 @@
   "elk": {
     "name": "Los evropský",
     "scoring": "2 b. za sazenici a za kartu se symboly stromů losa (včetně sebe)",
-    "context": "Karty se symboly stromů losa + sazenice"
+    "context": "Karty se symboly stromů losa"
   },
   "european_bison": {
     "name": "Zubr evropský",

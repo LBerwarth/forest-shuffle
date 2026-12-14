@@ -420,7 +420,7 @@
   "elk": {
     "name": "Älg",
     "scoring": "2 p per trädplanta och per kort som visar Älgens trädsymboler (inkl. sig själv)",
-    "context": "Kort som visar Älgens trädsymboler + plantor"
+    "context": "Kort som visar Älgens trädsymboler"
   },
   "european_bison": {
     "name": "Visent",

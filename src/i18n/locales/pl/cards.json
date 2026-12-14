@@ -420,7 +420,7 @@
   "elk": {
     "name": "Łoś",
     "scoring": "2 pkt za sadzonkę i za kartę z symbolami drzew Łosia (wliczając siebie)",
-    "context": "Karty z symbolami drzew Łosia + sadzonki"
+    "context": "Karty z symbolami drzew Łosia"
   },
   "european_bison": {
     "name": "Żubr",

@@ -420,7 +420,7 @@
   "elk": {
     "name": "Elg",
     "scoring": "2 p per ungtre og per kort som viser Elgens tresymboler (inkl. seg selv)",
-    "context": "Kort som viser Elgens tresymboler + ungtrær"
+    "context": "Kort som viser Elgens tresymboler"
   },
   "european_bison": {
     "name": "Visent",

@@ -420,7 +420,7 @@
   "elk": {
     "name": "Elg",
     "scoring": "2 point pr. ungt træ og pr. kort med elgens træsymboler (inkl. sig selv)",
-    "context": "Kort med elgens træsymboler + unge træer"
+    "context": "Kort med elgens træsymboler"
   },
   "european_bison": {
     "name": "Europæisk bison",

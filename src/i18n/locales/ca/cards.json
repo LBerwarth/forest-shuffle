@@ -420,7 +420,7 @@
   "elk": {
     "name": "Ant",
     "scoring": "2 pts per plançó i per carta amb els símbols d'arbre de l'Ant (ell mateix inclòs)",
-    "context": "Cartes amb els símbols d'arbre de l'Ant + plançons"
+    "context": "Cartes amb els símbols d'arbre de l'Ant"
   },
   "european_bison": {
     "name": "Bisó europeu",

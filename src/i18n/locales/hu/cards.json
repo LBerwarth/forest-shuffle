@@ -420,7 +420,7 @@
   "elk": {
     "name": "Jávorszarvas",
     "scoring": "2 pont facsemeténként és a jávorszarvas faszimbólumait mutató kártyánként (önmagával együtt)",
-    "context": "A jávorszarvas faszimbólumait mutató kártyák + csemeték"
+    "context": "A jávorszarvas faszimbólumait mutató kártyák"
   },
   "european_bison": {
     "name": "Európai bölény",

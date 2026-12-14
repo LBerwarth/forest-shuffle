@@ -420,7 +420,7 @@
   "elk": {
     "name": "Alce",
     "scoring": "2 pts por rebento de árvore e por carta com os símbolos de árvore do Alce (incl. ele mesmo)",
-    "context": "Cartas com os símbolos de árvore do Alce + rebentos"
+    "context": "Cartas com os símbolos de árvore do Alce"
   },
   "european_bison": {
     "name": "Bisonte-europeu",

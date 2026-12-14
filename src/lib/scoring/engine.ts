@@ -331,10 +331,8 @@ const scoringFunctions: Record<string, ScoringFunction> = {
   // Woodland lateral
   bee_swarm: (count, ctx) => count * countTag(ctx, 'plant'),
   crane_fly: (count, ctx) => count * countTag(ctx, 'bat'),
-  elk: (_count, _ctx, metadata) => {
-    // 2pts per tree sapling and per card showing Elk's tree symbols (incl self)
-    return (metadata?.contextValue ?? 0) * 2
-  },
+  elk: (count, ctx, metadata) =>
+    ((metadata?.contextValue ?? 0) + count * countCard(ctx, 'tree_sapling')) * 2,
   european_bison: (count, _ctx, metadata) => {
     // 2pts per card showing one of its tree symbols (incl self), per Bison
     if (count === 0) return 0

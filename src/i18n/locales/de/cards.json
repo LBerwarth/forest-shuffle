@@ -420,7 +420,7 @@
   "elk": {
     "name": "Elch",
     "scoring": "2 Pkt. pro Setzling und pro Karte mit den Baumsymbolen des Elchs (sich selbst eingeschlossen)",
-    "context": "Karten mit Baumsymbolen des Elchs + Setzlinge"
+    "context": "Karten mit Baumsymbolen des Elchs"
   },
   "european_bison": {
     "name": "Wisent",

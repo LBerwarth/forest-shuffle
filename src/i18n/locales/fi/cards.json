@@ -420,7 +420,7 @@
   "elk": {
     "name": "Hirvi",
     "scoring": "2 p / puuntaimi ja kortti, jossa hirven puusymboli (ml. tämä)",
-    "context": "Kortit, joissa hirven puusymbolit + taimet"
+    "context": "Kortit, joissa hirven puusymbolit"
   },
   "european_bison": {
     "name": "Visentti",
